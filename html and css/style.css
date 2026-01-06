@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+.navbar {
+  background-color: #2874f0;
+  padding: 10px;
+}
+
+.navbar a {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+.banner {
+  background-color: #eee;
+  padding: 40px;
+  text-align: center;
+}
+
+.heading {
+  margin: 20px;
+}
+
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 20px;
+}
+
+.card {
+  width: 200px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 10px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+}
+
+.card img:hover {
+  transform: scale(1.05);
+}
+
+.price {
+  color: green;
+}
+
+.off {
+  color: red;
+  font-size: 14px;
+}
+
+button {
+  background-color: green;
+  color: white;
+  border: none;
+  padding: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: darkgreen;
+}
+
+.login-box {
+  width: 300px;
+  border: 1px solid #ccc;
+  margin: auto;
+  margin-top: 50px;
+  padding: 20px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 5px;
+}
